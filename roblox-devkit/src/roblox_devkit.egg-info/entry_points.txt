@@ -1,0 +1,2 @@
+[console_scripts]
+roblox-devkit = roblox_devkit.cli:main

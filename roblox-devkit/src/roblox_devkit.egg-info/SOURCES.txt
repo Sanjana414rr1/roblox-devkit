@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+src/roblox_devkit/__init__.py
+src/roblox_devkit/cli.py
+src/roblox_devkit.egg-info/PKG-INFO
+src/roblox_devkit.egg-info/SOURCES.txt
+src/roblox_devkit.egg-info/dependency_links.txt
+src/roblox_devkit.egg-info/entry_points.txt
+src/roblox_devkit.egg-info/top_level.txt
+tests/test_cli.py
